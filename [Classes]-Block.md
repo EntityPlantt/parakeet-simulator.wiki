@@ -30,11 +30,12 @@ Name | Default | Description
 `world` | null | The block's [world](World)
 
 ## Methods
-```ts
-tick(): undefined
-```
-Makes the block tick
-```ts
-break(): ActionResult
-```
-Breaks the block
+> ```ts
+> tick(): undefined
+> ```
+> Makes the block tick
+
+> ```ts
+> break(): ActionResult
+> ```
+> Breaks the block
