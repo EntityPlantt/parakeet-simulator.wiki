@@ -1,3 +1,4 @@
+*Not to be confused with [Entity](Entity)*  
 *See [Classes](Classes) for all classes*
 
 ## Description
