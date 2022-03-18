@@ -9,7 +9,7 @@ World name | Description
 `default` | The main world where the player spawns
 
 ## World class
-See [Classes/World](Classes/World)
+*See [[Classes] World]([Classes]-World)*
 
 ## History
 Game version | Feature
