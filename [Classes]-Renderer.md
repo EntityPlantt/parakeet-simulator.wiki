@@ -31,3 +31,6 @@ Name | Default | Description
 > render(): undefined
 > ```
 > Render the world on the canvas
+
+## History
+*See [History](History)*

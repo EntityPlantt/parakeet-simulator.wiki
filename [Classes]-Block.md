@@ -39,3 +39,6 @@ Name | Default | Description
 > break(): ActionResult
 > ```
 > Breaks the block
+
+## History
+*See [History](History)*

@@ -67,3 +67,6 @@ Name | Default | Description
 > groundOnLeft(): Boolean
 > ```
 > Returns `true` if the entity has ground on its left, otherwise `false`
+
+## History
+*See [History](History)*
