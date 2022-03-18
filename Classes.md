@@ -2,7 +2,6 @@ All classes are in their corresponding files.
 For example, the class `Block` is in `lib/Block.js`.
 
 ## List of all classes
-### In `lib`:
 Class | Description
 --: | :--
 [`Block`](Classes/Block) | A tile in the [world](World)
