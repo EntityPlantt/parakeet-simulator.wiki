@@ -33,31 +33,37 @@ Name | Default | Description
 `world` | null | The entity's [world](World)
 
 ## Methods
-```ts
-tick(): undefined
-```
-Makes the entity tick and doing the motion part
-```ts
-kill(): ActionResult
-```
-Kills the entity
-```ts
-damage(health: Number): ActionResult
-```
-Damages the entity by `health` health
-```ts
-onGround(): Boolean
-```
-Returns `true` if the entity is on ground, otherwise `false`
-```ts
-belowGround(): Boolean
-```
-Returns `true` if the entity is below ground, otherwise `false`
-```ts
-groundOnRight(): Boolean
-```
-Returns `true` if the entity has ground on its right, otherwise `false`
-```ts
-groundOnLeft(): Boolean
-```
-Returns `true` if the entity has ground on its left, otherwise `false`
+> ```ts
+> tick(): undefined
+> ```
+> Makes the entity tick and doing the motion part
+
+> ```ts
+> kill(): ActionResult
+> ```
+> Kills the entity
+
+> ```ts
+> damage(health: Number): ActionResult
+> ```
+> Damages the entity by `health` health
+
+> ```ts
+> onGround(): Boolean
+> ```
+> Returns `true` if the entity is on ground, otherwise `false`
+
+> ```ts
+> belowGround(): Boolean
+> ```
+> Returns `true` if the entity is below ground, otherwise `false`
+
+> ```ts
+> groundOnRight(): Boolean
+> ```
+> Returns `true` if the entity has ground on its right, otherwise `false`
+
+> ```ts
+> groundOnLeft(): Boolean
+> ```
+> Returns `true` if the entity has ground on its left, otherwise `false`
