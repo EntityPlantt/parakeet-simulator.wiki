@@ -1,3 +1,4 @@
+*Not to be confused with [Block](Block)*  
 *See [Classes](Classes) for all classes*
 
 ## Description
