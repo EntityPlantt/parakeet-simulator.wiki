@@ -24,7 +24,7 @@ Name | Default | Description
 -- | -- | --
 `name` | Empty string | The block type's name
 `texture` | [Resource]([Classes]-Resource) | The block type's texture
-`canPassThrough` | false | Set to `true` if you want entities to pass through blocks of this type
+`canPassThrough` | false | If entities can pass through
 `breakTime` | Infinity | Breaking time for the block
 
 ### Function properties
