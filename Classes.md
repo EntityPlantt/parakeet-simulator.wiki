@@ -1,3 +1,5 @@
+*Not to be confused with [Objects](Objects)*
+
 All classes are in their corresponding files.  
 For example, the class `Block` is in `lib/Block.js`.
 
