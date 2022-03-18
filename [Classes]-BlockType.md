@@ -28,22 +28,25 @@ Name | Default | Description
 `breakTime` | Infinity | Breaking time for the block
 
 ### Function properties
-```ts
-onBreak(block: Block): ActionResult
-```
-Do code before breaking, return `ActionResult.DENY` if wanted to prevent breaking
-```ts
-onInteract(block: Block): undefined
-```
-*Not in use*
-```ts
-onSpawn(block: Block): ActionResult
-```
-Do code on spawning, return `ActionResult.DENY` if wanted to prevent spawning
-```ts
-onTick(block: Block): undefined
-```
-Do code on block tick
+> ```ts
+> onBreak(block: Block): ActionResult
+> ```
+> Do code before breaking, return `ActionResult.DENY` if wanted to prevent breaking
+
+> ```ts
+> onInteract(block: Block): undefined
+> ```
+> *Not in use*
+
+> ```ts
+> onSpawn(block: Block): ActionResult
+> ```
+> Do code on spawning, return `ActionResult.DENY` if wanted to prevent spawning
+
+> ```ts
+> onTick(block: Block): undefined
+> ```
+> Do code on block tick
 
 ## Methods
 *No methods*
