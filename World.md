@@ -3,7 +3,7 @@ A world is a dimension that is made of blocks and entities.
 
 There is currently **1** world in the game.
 
-### List of worlds
+## List of worlds
 World name | Description
 :--: | :--
 `default` | The main world where the player spawns
