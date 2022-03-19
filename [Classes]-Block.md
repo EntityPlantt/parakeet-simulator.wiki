@@ -2,7 +2,7 @@
 *See [Classes](Classes) for all classes*
 
 ## Description
-The `Block` class is used to determine a single tile in the [world](World)
+The `Block` class is used to determine a single tile in the [world](World).
 
 ## Imports
 - [BlockType]([Classes]-BlockType)
@@ -39,6 +39,3 @@ Name | Default | Description
 > break(): ActionResult
 > ```
 > Breaks the block
-
-## History
-*See [Releases](../releases)*

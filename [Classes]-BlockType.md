@@ -1,7 +1,7 @@
 *See [Classes](Classes) for all classes*
 
 ## Description
-The `BlockType` class is used to create a type for the [block](Block)
+The `BlockType` class is used to create a type for the [block](Block).
 
 ## Imports
 - [Resource]([Classes]-Resource)
@@ -50,6 +50,3 @@ Name | Default | Description
 
 ## Methods
 *No methods*
-
-## History
-*See [Releases](../releases)*

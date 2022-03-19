@@ -10,6 +10,3 @@ World name | Description
 
 ## World class
 *See [[Classes] World]([Classes]-World)*
-
-## History
-*See [Releases](../releases)*

@@ -2,7 +2,7 @@
 *See [Classes](Classes) for all classes*
 
 ## Description
-The `Entity` class is used to determine a single living or static entity in the [world](World)
+The `Entity` class is used to determine a single living or static entity in the [world](World).
 
 ## Imports
 - [EntityType]([Classes]-EntityType)
@@ -67,6 +67,3 @@ Name | Default | Description
 > groundOnLeft(): Boolean
 > ```
 > Returns `true` if the entity has ground on its left, otherwise `false`
-
-## History
-*See [Releases](../releases)*

@@ -1,7 +1,7 @@
 *See [Classes](Classes) for all classes*
 
 ## Description
-The `EntityType` class is used to create a type for the [entity](Entity)
+The `EntityType` class is used to create a type for the [entity](Entity).
 
 ## Imports
 - [Resource]([Classes]-Resource)
@@ -60,6 +60,3 @@ Name | Default | Description
 
 ## Methods
 *No methods*
-
-## History
-*See [Releases](../releases)*

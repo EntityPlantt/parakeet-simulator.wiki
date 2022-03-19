@@ -52,6 +52,3 @@ TerrainGenerator.settings = {
 > Generates terrain, where:
 > - `x` is a number, the begin X position of generating
 > - `width` is a number, how many blocks to the right to generate
-
-## History
-*See [Releases](../releases)*
