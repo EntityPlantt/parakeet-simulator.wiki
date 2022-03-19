@@ -16,10 +16,10 @@ This property contains all the key bindings used in the game.
 Every property has this structure:
 ```yaml
 <Key>: # The key
-	down: "function(args)"
-	# The "down" function, see about "args" below
-	up: "function(args)"
-	# The "up" function, see about "args" below
+  down: function(args)
+  # The "down" function, see about "args" below
+  up: function(args)
+  # The "up" function, see about "args" below
 ```
 *See [`args` argument](#args-argument-keybindings)*
 
