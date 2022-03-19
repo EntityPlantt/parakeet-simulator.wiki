@@ -19,5 +19,11 @@ A block is a tile in the world.
 - **Leaves**  
   Generates as a leaf block on the trees in the world `default`.
 
+## Properties
+These are some block's properties:
+
+### Can pass through
+Entities don't recognise this block as a ground block.
+
 ## Block class
 *See [[Classes] Block]([Classes]-Block)*
