@@ -31,6 +31,7 @@ Name | Default | Description
 `x` | 0 | The entity X position
 `y` | 0 | The entity Y position
 `world` | null | The entity's [world](World)
+`uuid` | undefined | The entity's UUID
 
 ## Methods
 > ```ts
