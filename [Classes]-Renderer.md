@@ -33,4 +33,4 @@ Name | Default | Description
 > Render the world on the canvas
 
 ## History
-*See [History](History)*
+*See [Releases](../releases)*

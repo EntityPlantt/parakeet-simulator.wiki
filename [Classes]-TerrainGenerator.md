@@ -54,4 +54,4 @@ TerrainGenerator.settings = {
 > - `width` is a number, how many blocks to the right to generate
 
 ## History
-*See [History](History)*
+*See [Releases](../releases)*

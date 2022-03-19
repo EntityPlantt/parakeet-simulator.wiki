@@ -52,4 +52,4 @@ Name | Default | Description
 *No methods*
 
 ## History
-See [History](History)
+*See [Releases](../releases)*

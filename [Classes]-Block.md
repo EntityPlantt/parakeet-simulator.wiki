@@ -41,4 +41,4 @@ Name | Default | Description
 > Breaks the block
 
 ## History
-*See [History](History)*
+*See [Releases](../releases)*

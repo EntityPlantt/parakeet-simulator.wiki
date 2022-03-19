@@ -37,4 +37,4 @@ For `type` | Data | Description
 *No methods*
 
 ## History
-*See [History](History)*
+*See [Releases](../releases)*
