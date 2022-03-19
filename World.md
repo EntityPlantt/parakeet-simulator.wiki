@@ -1,3 +1,5 @@
+*For the class, see [[Classes] World]([Classes]-World)*
+
 ## Description
 A world is a dimension that is made of blocks and entities.
 
