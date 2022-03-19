@@ -9,8 +9,8 @@ An entity is a living or static object in the world. It is different from the [b
   Air despawns when generated in a world.  
   Is used as a default entity type.  
   ![Air/default](https://entityplantt.github.io/parakeet-simulator/assets/entities/air/default.png)
-- **Player**
-  [*Can fly*](#can-fly)
+- **Player**  
+  [*Can fly*](#can-fly)  
   This is the player entity; there is only one, and that's you.  
   ![Player/default](https://entityplantt.github.io/parakeet-simulator/assets/entities/player/default.png)  
   ![Player/default-rotated](https://entityplantt.github.io/parakeet-simulator/assets/entities/player/default-rotated.png)  
