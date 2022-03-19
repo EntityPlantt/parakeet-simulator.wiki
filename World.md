@@ -15,7 +15,7 @@ World name | Description
 Game version | Feature
 -- | --
 1.0.0 | Added world `default`
-1.0.0 | Added class Worlds
+1.0.0 | Added class [World]([Classes]-World)
 
 ## Gallery
 The world `default` at the seed `Parakeet Simulator`
