@@ -12,3 +12,8 @@ World name | Description
 
 ## World class
 *See [[Classes] World]([Classes]-World)*
+
+## Seed
+The world has a seed; that's a number or a string determining how will the terrain generate, including the ground, trees, etc.
+
+Examples of seeds are `0`, `Parakeet Simulator` and `Seed123`.
